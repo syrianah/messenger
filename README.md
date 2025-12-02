@@ -144,14 +144,6 @@ pnpm tauri build
 - [x] Custom user agent
 - [x] Security policy (CSP)
 
-### Planned 🚧
-- [ ] Badge count from unread messages
-- [ ] Multi-account support
-- [ ] Enhanced notification bridging
-- [ ] Deep link support (messenger://)
-- [ ] Auto-updater
-- [ ] Custom themes
-
 ## Troubleshooting
 
 ### "Unsupported Browser" Warning
