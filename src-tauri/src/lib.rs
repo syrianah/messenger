@@ -37,8 +37,11 @@ fn reload_page(app: AppHandle) -> Result<(), String> {
 
 #[tauri::command]
 fn open_devtools(app: AppHandle) -> Result<(), String> {
-    if let Some(window) = app.get_webview_window("messenger") {
-        window.open_devtools();
+    #[cfg(debug_assertions)]
+    {
+        if let Some(window) = app.get_webview_window("messenger") {
+            window.open_devtools();
+        }
     }
     Ok(())
 }
@@ -183,8 +186,11 @@ pub fn run() {
                         }
                     }
                     "devtools" => {
-                        if let Some(window) = app.get_webview_window("messenger") {
-                            window.open_devtools();
+                        #[cfg(debug_assertions)]
+                        {
+                            if let Some(window) = app.get_webview_window("messenger") {
+                                window.open_devtools();
+                            }
                         }
                     }
                     "reset_menu" => {
